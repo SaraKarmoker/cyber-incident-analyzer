@@ -1,4 +1,6 @@
-# Cyber Incident Analyzer
+﻿# Cyber Incident Analyzer
+
+**Live demo:** https://cyber-incident-analyzer.onrender.com (the first visit may take a minute)
 
 A web application that finds likely attacks in network traffic data using machine learning, and gives first-step guidance for cyber incidents described in plain English.
 
@@ -161,14 +163,14 @@ Interactive documentation: `http://127.0.0.1:8000/docs`
 - AI answers can be wrong, and typed text is sent to Google
 - The checklist and complaint draft rely on English keywords
 - Review decisions are not saved
-- No user accounts, and it currently runs locally only
+- No user accounts
 - Helplines are for India: 1930 (cyber fraud), 112 (emergency)
 
 ## Future work
 
 - Read Wireshark capture files
 - Test on newer traffic data
-- Deploy online with rate limits
+- Add rate limits to the online version
 - Save review decisions
 
 ## Development note
@@ -179,3 +181,4 @@ Built as a learning project, with help from an AI assistant for code and guidanc
 
 **Susmita Karmoker Saraboni**  
 B.Tech in Computer Science and Engineering, Semester V, Brainware University
+
