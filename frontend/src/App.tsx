@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+﻿import { useEffect, useState } from "react";
 import type { ChangeEvent } from "react";
 import { Activity, Download, History, Info, LayoutGrid, List, Upload, X } from "lucide-react";
 
@@ -8,7 +8,7 @@ type Incident = {
 };
 type Report = { id: number; time: string; file: string; total: number; attacks: number };
 
-const API = "http://127.0.0.1:8000";
+const API = import.meta.env.DEV ? "http://127.0.0.1:8000" : "";
 const LEVELS = ["Critical", "High", "Medium", "Low", "None"];
 const NAV = [["Get help", Info], ["Overview", LayoutGrid], ["Incidents", List], ["History", History], ["About the model", Info]] as const;
 const ABOUT: Record<string, string> = {
@@ -430,3 +430,4 @@ export default function App() {
     </div>
   );
 }
+

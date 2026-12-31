@@ -53,3 +53,5 @@ def history():
     return database("SELECT * FROM reports ORDER BY id DESC LIMIT 20")
 from ai import router
 app.include_router(router)
+from fastapi.staticfiles import StaticFiles
+app.mount('/', StaticFiles(directory='frontend/dist', html=True))

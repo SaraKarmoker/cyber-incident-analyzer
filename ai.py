@@ -31,7 +31,7 @@ def api_key():
             name, _, value = line.partition("=")
             if name.strip() == "GEMINI_API_KEY":
                 return value.strip().strip("\"'")
-    return ""
+    return __import__("os").environ.get("GEMINI_API_KEY", "")
 
 
 @router.post("/ask")
@@ -56,3 +56,4 @@ def ask(question: Question):
     except Exception as error:
         print("Gemini error:", error)
         raise HTTPException(502, "The AI could not answer. Please try again.")
+
