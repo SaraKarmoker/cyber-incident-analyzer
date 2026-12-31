@@ -1,0 +1,7 @@
+.env
+.venv*/
+__pycache__/
+data/
+sample.csv
+history.db
+frontend/node_modules/
